@@ -20,14 +20,14 @@ I moved into AI and automation in 2025 and have worked as a freelance AI Automat
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Smile Care Dental AI](https://github.com/mshaheer7u-cloud/smile-care-dental-appointment-AI-system) | Books dental appointments over WhatsApp, creates appointment records and sends online reports | n8n, WhatsApp API |
-| [Amanat Health](https://github.com/mshaheer7u-cloud/Amanat-Health) | Voice agent for Lady Health Workers: logs home visits by speaking in Urdu or Punjabi and flags danger signs | Python, AssemblyAI, LLM |
+| [Smile Care Dental AI](https://github.com/hina-kanwal-ai/smile-care-dental-appointment-AI-system) | Books dental appointments over WhatsApp, creates appointment records and sends online reports | n8n, WhatsApp API |
+| [Amanat Health](https://github.com/hina-kanwal-ai/Amanat-Health) | Voice agent for Lady Health Workers: logs home visits by speaking in Urdu or Punjabi and flags danger signs | Python, AssemblyAI, LLM |
 | Umrah & Hajj RAG Assistant | Answers pilgrims' questions from trusted guidance documents | RAG, embeddings, vector database |
-| [Beat the AI](https://github.com/mshaheer7u-cloud/TicTacToeAI) | Tic-Tac-Toe against a Q-learning agent trained on 100,000 self-play games | Python, reinforcement learning |
-| [Book Recommender](https://github.com/mshaheer7u-cloud/Book-Recommender-System) | Suggests books by popularity and by similarity to books you already like | Python, Flask, collaborative filtering |
-| [Used Car Price Predictor](https://github.com/mshaheer7u-cloud/UsedCarPricePredictor) | Estimates a used car's price from its specifications | scikit-learn, Streamlit |
-| [Customer Segment Finder](https://github.com/mshaheer7u-cloud/CustomerSegmentFinder) | Groups customers into segments for targeted marketing | K-Means, Python |
-| [Little Qari](https://github.com/mshaheer7u-cloud/Little-Qari-Tajweed) | Tajweed lessons that help children read the Quran with correct pronunciation | HTML, JavaScript |
+| [Beat the AI](https://github.com/hina-kanwal-ai/TicTacToeAI) | Tic-Tac-Toe against a Q-learning agent trained on 100,000 self-play games | Python, reinforcement learning |
+| [Book Recommender](https://github.com/hina-kanwal-ai/Book-Recommender-System) | Suggests books by popularity and by similarity to books you already like | Python, Flask, collaborative filtering |
+| [Used Car Price Predictor](https://github.com/hina-kanwal-ai/UsedCarPricePredictor) | Estimates a used car's price from its specifications | scikit-learn, Streamlit |
+| [Customer Segment Finder](https://github.com/hina-kanwal-ai/CustomerSegmentFinder) | Groups customers into segments for targeted marketing | K-Means, Python |
+| [Little Qari](https://github.com/hina-kanwal-ai/Little-Qari-Tajweed) | Tajweed lessons that help children read the Quran with correct pronunciation | HTML, JavaScript |
 
 ## Tools
 
