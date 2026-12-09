@@ -24,7 +24,7 @@ I moved into AI and automation in 2025 and have worked as a freelance AI Automat
 |---|---|---|
 | [Smile Care Dental AI](https://github.com/hina-kanwal-ai/smile-care-dental-appointment-AI-system) | Books dental appointments over WhatsApp, creates appointment records and sends online reports | n8n, WhatsApp API |
 | [Amanat Health](https://github.com/hina-kanwal-ai/Amanat-Health) | Voice agent for Lady Health Workers: logs home visits by speaking in Urdu or Punjabi and flags danger signs | Python, AssemblyAI, LLM |
-| Umrah & Hajj RAG Assistant | Answers pilgrims' questions from trusted guidance documents | RAG, embeddings, vector database |
+| [Umrah & Hajj AI Assistant](https://youtu.be/pP9RxiHkp5I) (demo video) | Answers a travel agency's customer questions 24/7 from its own FAQ document | n8n, RAG, OpenAI, vector store |
 | [Beat the AI](https://github.com/hina-kanwal-ai/TicTacToeAI) | Tic-Tac-Toe against a Q-learning agent trained on 100,000 self-play games | Python, reinforcement learning |
 | [Book Recommender](https://github.com/hina-kanwal-ai/Book-Recommender-System) | Suggests books by popularity and by similarity to books you already like | Python, Flask, collaborative filtering |
 | [Used Car Price Predictor](https://github.com/hina-kanwal-ai/UsedCarPricePredictor) | Estimates a used car's price from its specifications | scikit-learn, Streamlit |
