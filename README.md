@@ -4,6 +4,7 @@
 
 <a href="mailto:hina.kanwal.ai@gmail.com"><img src="https://img.shields.io/badge/Email-hina.kanwal.ai%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
 <a href="https://www.upwork.com/freelancers/~01532a985b88758421"><img src="https://img.shields.io/badge/Upwork-Hire%20me-14A800?style=flat&logo=upwork&logoColor=white"/></a>
+<a href="https://hina-kanwal-ai.github.io"><img src="https://img.shields.io/badge/Portfolio-hina--kanwal--ai.github.io-0E6B62?style=flat&logo=googlechrome&logoColor=white"/></a>
 
 Small businesses lose hours every week to the same jobs: answering the same questions, booking appointments, logging records by hand. I build AI agents and automated workflows that take that work over, connected to the tools a business already uses, like WhatsApp, databases and calendars.
 
