@@ -3,6 +3,7 @@
 ### AI Automation Developer — n8n workflows, RAG chatbots, AI voice agents and WhatsApp booking bots
 
 <a href="mailto:hina.kanwal.ai@gmail.com"><img src="https://img.shields.io/badge/Email-hina.kanwal.ai%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+<a href="https://www.upwork.com/freelancers/~01532a985b88758421"><img src="https://img.shields.io/badge/Upwork-Hire%20me-14A800?style=flat&logo=upwork&logoColor=white"/></a>
 
 Small businesses lose hours every week to the same jobs: answering the same questions, booking appointments, logging records by hand. I build AI agents and automated workflows that take that work over, connected to the tools a business already uses, like WhatsApp, databases and calendars.
 
@@ -31,7 +32,7 @@ I moved into AI and automation in 2025 and have worked as a freelance AI Automat
 
 ## Tools
 
-Python, pandas, NumPy, scikit-learn, XGBoost, LLM APIs, RAG, vector databases, n8n, Vapi, Supabase, PostgreSQL, FastAPI, Flask, Streamlit, Docker, AWS
+Python, pandas, NumPy, scikit-learn, XGBoost, LLM APIs, RAG, vector databases, n8n, Make.com, Vapi, Supabase, PostgreSQL, FastAPI, Flask, Streamlit, Docker, AWS
 
 ## Certifications
 
@@ -40,4 +41,4 @@ Python, pandas, NumPy, scikit-learn, XGBoost, LLM APIs, RAG, vector databases, n
 
 ## Working together
 
-Have a task your team repeats every day, or an idea for a chatbot or voice agent? Email me a few lines about it at hina.kanwal.ai@gmail.com and I'll reply with how I would build it.
+Have a task your team repeats every day, or an idea for a chatbot or voice agent? Email me a few lines about it at hina.kanwal.ai@gmail.com, or reach me on Upwork, and I'll reply with how I would build it.
