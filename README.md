@@ -1,42 +1,43 @@
-<h1 align="center">Hina Kanwal</h1>
-<h3 align="center">AI Automation Developer · Generative AI & RAG · Machine Learning</h3>
+# Hina Kanwal
 
-<p align="center">
-  <a href="mailto:m.shaheer7u@gmail.com"><img src="https://img.shields.io/badge/Email-m.shaheer7u%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-</p>
+### AI Automation Developer — n8n workflows, RAG chatbots, AI voice agents and WhatsApp booking bots
 
----
+<a href="mailto:m.shaheer7u@gmail.com"><img src="https://img.shields.io/badge/Email-m.shaheer7u%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
 
-### About me
+Small businesses lose hours every week to the same jobs: answering the same questions, booking appointments, logging records by hand. I build AI agents and automated workflows that take that work over, connected to the tools a business already uses, like WhatsApp, databases and calendars.
 
-I build AI systems that solve real business problems — RAG assistants, voice agents, and automated workflows that connect AI models to the tools businesses already use (WhatsApp, databases, calendars, CRMs).
+I moved into AI and automation in 2025 and have worked as a freelance AI Automation Developer since then. Before that I ran my own clothing business for over ten years, so I think about how a system fits into someone's working day, not just whether it runs.
 
-- 🤖 **Focus:** Generative AI, RAG, AI agents, and workflow automation
-- 🛠️ **Day to day:** Python, LLM APIs, n8n, Supabase/PostgreSQL, Vapi, Docker, AWS
-- 📈 **Background:** machine learning projects in regression, classification and clustering, deployed with Streamlit
-- 🎓 **Certifications:** AWS AI & ML Scholars (Udacity × AWS) · Microsoft AI Skills Fest 2026
-- 💼 Freelance AI Automation Developer since 2025 — open to remote projects and roles
+## What I build
 
----
+- n8n workflow automation, API and webhook integrations
+- RAG chatbots that answer from your own documents (embeddings, vector databases)
+- AI voice agents, including Urdu and Punjabi speech
+- WhatsApp chatbots and appointment booking bots
+- Machine learning models for prediction, classification and clustering, deployed as simple web apps
 
-### Featured projects
+## Projects
 
-| Project | What it does | Stack |
+| Project | What it does | Built with |
 |---|---|---|
-| [Smile Care – Dental Appointment AI](https://github.com/mshaheer7u-cloud/smile-care-dental-appointment-AI-system) | Automates booking, reminders and patient questions for a dental clinic | n8n, LLM, Supabase, WhatsApp |
-| Umrah & Hajj RAG Assistant | Answers pilgrims' questions from verified guidance documents | RAG, embeddings, vector DB |
-| Amanat AI Voice Agent | Phone voice agent that handles customer calls end to end | Vapi, LLM, webhooks |
-| [Customer Segment Finder](https://github.com/mshaheer7u-cloud/CustomerSegmentFinder) | Groups customers into segments with K-Means for targeted marketing | Python, scikit-learn, Streamlit |
-| [Used Car Price Predictor](https://github.com/mshaheer7u-cloud/UsedCarPricePredictor) | Predicts used-car prices from vehicle specifications | Python, scikit-learn, Streamlit |
+| [Smile Care Dental AI](https://github.com/mshaheer7u-cloud/smile-care-dental-appointment-AI-system) | Books dental appointments over WhatsApp, creates appointment records and sends online reports | n8n, WhatsApp API |
+| [Amanat Health](https://github.com/mshaheer7u-cloud/Amanat-Health) | Voice agent for Lady Health Workers: logs home visits by speaking in Urdu or Punjabi and flags danger signs | Python, AssemblyAI, LLM |
+| Umrah & Hajj RAG Assistant | Answers pilgrims' questions from trusted guidance documents | RAG, embeddings, vector database |
+| [Beat the AI](https://github.com/mshaheer7u-cloud/TicTacToeAI) | Tic-Tac-Toe against a Q-learning agent trained on 100,000 self-play games | Python, reinforcement learning |
+| [Book Recommender](https://github.com/mshaheer7u-cloud/Book-Recommender-System) | Suggests books by popularity and by similarity to books you already like | Python, Flask, collaborative filtering |
+| [Used Car Price Predictor](https://github.com/mshaheer7u-cloud/UsedCarPricePredictor) | Estimates a used car's price from its specifications | scikit-learn, Streamlit |
+| [Customer Segment Finder](https://github.com/mshaheer7u-cloud/CustomerSegmentFinder) | Groups customers into segments for targeted marketing | K-Means, Python |
+| [Little Qari](https://github.com/mshaheer7u-cloud/Little-Qari-Tajweed) | Tajweed lessons that help children read the Quran with correct pronunciation | HTML, JavaScript |
 
----
+## Tools
 
-### Tech stack
+Python, pandas, NumPy, scikit-learn, XGBoost, LLM APIs, RAG, vector databases, n8n, Vapi, Supabase, PostgreSQL, FastAPI, Flask, Streamlit, Docker, AWS
 
-**AI & ML:** Python · NumPy · pandas · scikit-learn · XGBoost · LLM APIs · RAG · Embeddings · Vector databases  
-**Automation & backend:** n8n · FastAPI · Supabase · PostgreSQL · REST APIs · Vapi · WhatsApp API  
-**Cloud & deployment:** AWS · Docker · Streamlit · Vercel
+## Certifications
 
----
+- AWS AI & ML Scholars — Udacity and AWS (2026)
+- Microsoft AI Skills Fest (2026)
 
-<p align="center"><i>Open to freelance projects and remote AI roles — the fastest way to reach me is email.</i></p>
+## Working together
+
+Have a task your team repeats every day, or an idea for a chatbot or voice agent? Email me a few lines about it at m.shaheer7u@gmail.com and I'll reply with how I would build it.
