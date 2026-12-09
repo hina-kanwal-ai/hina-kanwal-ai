@@ -1,41 +1,42 @@
-# 💫 Hi 👋, I'm Hina Kanwal
-**A passionate AI Engineer || Data Scientist || from Pakistan**
+<h1 align="center">Hina Kanwal</h1>
+<h3 align="center">AI Automation Developer · Generative AI & RAG · Machine Learning</h3>
 
-Email Me 👉 ✉️ **m.shaheer7u@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
-I build practical, end-to-end machine learning projects — not just <br>notebooks, but deployed, working applications<br>
-📊 My focus: turning raw data into honest, business-relevant insights <br>across regression, classification, and clustering problems<br>
-🎯 Featured work: software effort estimation, sports outcome prediction, <br>fraud detection, and customer segmentation<br>
-🌱 Currently sharpening my skills through learning  AI from different clouds's 2026 program<br>
-💬 Ask me about: scikit-learn, XGBoost, Streamlit deployment, or honest <br>model evaluation<br>
-
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Hina Kanwal) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Hina Kanwal Ateeq) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Hina Kanwal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto://m.shaheer7u@gmail.com) 
-
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mshaheer7u-cloud&theme=merko&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mshaheer7u-cloud&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mshaheer7u-cloud&theme=merko&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mshaheer7u-cloud&theme=default_repocard&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mshaheer7u-cloud&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="mailto:m.shaheer7u@gmail.com"><img src="https://img.shields.io/badge/Email-m.shaheer7u%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=mshaheer7u-cloud&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About me
+
+I build AI systems that solve real business problems — RAG assistants, voice agents, and automated workflows that connect AI models to the tools businesses already use (WhatsApp, databases, calendars, CRMs).
+
+- 🤖 **Focus:** Generative AI, RAG, AI agents, and workflow automation
+- 🛠️ **Day to day:** Python, LLM APIs, n8n, Supabase/PostgreSQL, Vapi, Docker, AWS
+- 📈 **Background:** machine learning projects in regression, classification and clustering, deployed with Streamlit
+- 🎓 **Certifications:** AWS AI & ML Scholars (Udacity × AWS) · Microsoft AI Skills Fest 2026
+- 💼 Freelance AI Automation Developer since 2025 — open to remote projects and roles
+
+---
+
+### Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Smile Care – Dental Appointment AI](https://github.com/mshaheer7u-cloud/smile-care-dental-appointment-AI-system) | Automates booking, reminders and patient questions for a dental clinic | n8n, LLM, Supabase, WhatsApp |
+| Umrah & Hajj RAG Assistant | Answers pilgrims' questions from verified guidance documents | RAG, embeddings, vector DB |
+| Amanat AI Voice Agent | Phone voice agent that handles customer calls end to end | Vapi, LLM, webhooks |
+| [Customer Segment Finder](https://github.com/mshaheer7u-cloud/CustomerSegmentFinder) | Groups customers into segments with K-Means for targeted marketing | Python, scikit-learn, Streamlit |
+| [Used Car Price Predictor](https://github.com/mshaheer7u-cloud/UsedCarPricePredictor) | Predicts used-car prices from vehicle specifications | Python, scikit-learn, Streamlit |
+
+---
+
+### Tech stack
+
+**AI & ML:** Python · NumPy · pandas · scikit-learn · XGBoost · LLM APIs · RAG · Embeddings · Vector databases  
+**Automation & backend:** n8n · FastAPI · Supabase · PostgreSQL · REST APIs · Vapi · WhatsApp API  
+**Cloud & deployment:** AWS · Docker · Streamlit · Vercel
+
+---
+
+<p align="center"><i>Open to freelance projects and remote AI roles — the fastest way to reach me is email.</i></p>
